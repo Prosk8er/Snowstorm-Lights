@@ -85,7 +85,8 @@ class snowstorm_lights_module
 			$this->config->set('xmashover_enabled', $xmashover_enabled);
 
 			$selected = $request->variable('xmashover_effect', '');
-			if (!in_array($selected, $allowed_options, true)) {
+			if (!in_array($selected, $allowed_options, true))
+			{
 				$selected = '';
 			}
 
