@@ -66,4 +66,21 @@
 				<label for="xmashover_ucp_enabled0"><input type="radio" name="xmashover_ucp_enabled" id="xmashover_ucp_enabled0" value="0"{% if not S_XMASHOVER_UCP_ENABLED %} checked="checked"{% endif %} /> {{ lang('NO') }}</label>
 			</dd>
 		</dl>
+
+		{% if S_XMASHOVER_UCP_ENABLED %}
+			<dl>
+				<dt>
+					<label for="xmashover_ucp_effect">{{ lang('XMASHOVER_EFFECT') }}{{ lang('COLON') }}</label>
+					<br><span>{{ lang('XMASHOVER_EFFECT_EXPLAIN') }}</span>
+				</dt>
+				<dd>
+					<select id="xmashover_ucp_effect" name="xmashover_ucp_effect">
+						<option value="tree"{% if XMASHOVER_UCP_EFFECT == 'tree' %} selected{% endif %}>{{ lang('XMASHOVER_TREE') }}</option>
+						<option value="santa"{% if XMASHOVER_UCP_EFFECT == 'santa' %} selected{% endif %}>{{ lang('XMASHOVER_SANTA') }}</option>
+						<option value="snowman"{% if XMASHOVER_UCP_EFFECT == 'snowman' %} selected{% endif %}>{{ lang('XMASHOVER_SNOWMAN') }}</option>
+						<option value="reindeer"{% if XMASHOVER_UCP_EFFECT == 'reindeer' %} selected{% endif %}>{{ lang('XMASHOVER_REINDEER') }}</option>
+					</select>
+				</dd>
+			</dl>
+		{% endif %}
 	{% endif %}

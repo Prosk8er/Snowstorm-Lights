@@ -90,6 +90,8 @@ class listener implements EventSubscriberInterface
 			'S_SANTAHAT_UCP_ENABLED'	=> isset($this->user->data['user_santahat_enabled']) ? $this->user->data['user_santahat_enabled'] : '',
 			'S_XMASHOVER_ENABLED'		=> isset($this->config['xmashover_enabled']) ? $this->config['xmashover_enabled'] : '',
 			'S_XMASHOVER_UCP_ENABLED'	=> isset($this->user->data['user_xmashover_enabled']) ? $this->user->data['user_xmashover_enabled'] : '',
+			'XMASHOVER_EFFECT'		=> isset($this->config['xmashover_effect']) ? $this->config['xmashover_effect'] : '',
+			'XMASHOVER_UCP_EFFECT'		=> isset($this->user->data['user_xmashover_effect']) ? $this->user->data['user_xmashover_effect'] : '',
 		]);
 	}
 
@@ -105,6 +107,7 @@ class listener implements EventSubscriberInterface
 			'snowbg_ucp_enabled'	=> $this->request->variable('snowbg_ucp_enabled', (bool) $this->user->data['user_snowbg_enabled']),
 			'santahat_ucp_enabled'	=> $this->request->variable('santahat_ucp_enabled', (bool) $this->user->data['user_santahat_enabled']),
 			'xmashover_ucp_enabled'	=> $this->request->variable('xmashover_ucp_enabled', (bool) $this->user->data['user_xmashover_enabled']),
+			'xmashover_ucp_effect'	=> $this->request->variable('xmashover_ucp_effect', (string) $this->user->data['user_xmashover_effect']),
 		]);
 
 		$event['data'] = $data;
@@ -123,6 +126,7 @@ class listener implements EventSubscriberInterface
 			'user_snowbg_enabled'		=> $data['snowbg_ucp_enabled'],
 			'user_santahat_enabled'		=> $data['santahat_ucp_enabled'],
 			'user_xmashover_enabled'	=> $data['xmashover_ucp_enabled'],
+			'user_xmashover_effect'		=> $data['xmashover_ucp_effect'],
 		]);
 
 		$event['sql_ary'] = $sql_ary;

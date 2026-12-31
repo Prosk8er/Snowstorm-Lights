@@ -51,6 +51,8 @@ class snowstorm_lights_module
 		$form_key = 'acp_snowstorm_lights';
 		add_form_key($form_key);
 
+		$allowed_options = ['tree', 'santa', 'snowman', 'reindeer'];
+
 		// If form is submitted or previewed
 		if ($this->request->is_set_post('submit'))
 		{
@@ -82,6 +84,13 @@ class snowstorm_lights_module
 			$xmashover_enabled = $request->variable('xmashover_enabled', 0);
 			$this->config->set('xmashover_enabled', $xmashover_enabled);
 
+			$selected = $request->variable('xmashover_effect', '');
+			if (!in_array($selected, $allowed_options, true)) {
+				$selected = '';
+			}
+
+			$this->config->set('xmashover_effect', $selected);
+
 			// Output message to user for the update
 			trigger_error($this->user->lang('SNOWSTORM_LIGHTS_SAVED') . adm_back_link($this->u_action));
 		}
@@ -95,6 +104,7 @@ class snowstorm_lights_module
 			'SNOWBG_ENABLED'	=> $this->config['snowbg_enabled'],
 			'SANTAHAT_ENABLED'	=> $this->config['santahat_enabled'],
 			'XMASHOVER_ENABLED'	=> $this->config['xmashover_enabled'],
+			'XMASHOVER_EFFECT'	=> $this->config['xmashover_effect'],
 			'U_ACTION'		=> $this->u_action,
 		]);
 	}

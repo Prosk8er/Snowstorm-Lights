@@ -13,6 +13,11 @@
 {% if S_SNOWCSS_ENABLED and S_SNOWCSS_UCP_ENABLED %}
 	{% INCLUDECSS '@prosk8er_snowstormlights/snowflakes.css' %}
 {% endif %}
-{% if S_XMASHOVER_ENABLED and S_XMASHOVER_UCP_ENABLED %}
-	{% INCLUDECSS '@prosk8er_snowstormlights/xmashover.css' %}
+{% if S_XMASHOVER_ENABLED %}
+	{# Use UCP effect if enabled and set; otherwise fall back to ACP effect #}
+	{% set active_effect = (S_XMASHOVER_UCP_ENABLED and XMASHOVER_UCP_EFFECT) ? XMASHOVER_UCP_EFFECT : XMASHOVER_EFFECT %}
+
+	{% if active_effect in ['tree', 'santa', 'snowman', 'reindeer'] %}
+		{% INCLUDECSS '@prosk8er_snowstormlights/xmashover' ~ active_effect ~ '.css' %}
+	{% endif %}
 {% endif %}

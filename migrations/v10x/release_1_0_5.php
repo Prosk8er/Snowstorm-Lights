@@ -2,7 +2,7 @@
 /**
 *
 * @package Snowstorm and Lights
-* @copyright (c) 2025 Prosk8er <https://www.gotskillslounge.com>
+* @copyright (c) 2026 Prosk8er <https://www.gotskillslounge.com>
 * @license http://opensource.org/licenses/gpl-2.0.php GNU General Public License v2
 *
 */
@@ -16,7 +16,7 @@ class release_1_0_5 extends \phpbb\db\migration\migration
 		return version_compare($this->config['snowstorm_lights_version'], '1.0.5', '>=');
 	}
 
-	static public function depends_on()
+	public static function depends_on()
 	{
 		return ['\prosk8er\snowstormlights\migrations\v10x\release_1_0_4'];
 	}

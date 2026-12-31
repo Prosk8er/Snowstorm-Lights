@@ -4,7 +4,7 @@
 	"description": "Adds a Snowstorm and smashable christmas lights to your forum.",
 	"homepage": "https://github.com/Prosk8er/Snowstorm-Lights",
 	"version": "1.0.6-dev",
-	"time": "2026-03-20",
+	"time": "2026-12-30",
 	"keywords": ["phpbb", "extension", "snowstorm", "lights"],
 	"license": "GPL-2.0-only",
 	"authors": [
@@ -16,9 +16,9 @@
 		},
 		{
 			"name": "Rich McGirr",
-			"email": "rmcgirr83@rmcgirr83.org",
-			"homepage": "http://rmcgirr83.org/",
-			"role": "Contributor"
+			"email": "rmcgirr83@gmail.com",
+			"homepage": "https://www.phpbb.com/customise/db/author/rmcgirr83/contributions",
+			"role": "Former Contributor"
 		}
 	],
 	"require": {

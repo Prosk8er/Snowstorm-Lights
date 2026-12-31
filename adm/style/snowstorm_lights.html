@@ -77,6 +77,25 @@
 				<label><input type="radio" class="radio" name="xmashover_enabled" value="0"{% if not XMASHOVER_ENABLED %} checked="checked"{% endif %} /> {{ lang('NO') }}</label>
 			</dd>
 		</dl>
+
+		<br>
+
+		{% if XMASHOVER_ENABLED %}
+			<dl>
+				<dt>
+					<label for="xmashover_effect">{{ lang('XMASHOVER_EFFECT') }}{{ lang('COLON') }}</label>
+					<br><span>{{ lang('XMASHOVER_EFFECT_EXPLAIN') }}</span>
+				</dt>
+				<dd>
+					<select id="xmashover_effect" name="xmashover_effect">
+						<option value="tree"{% if XMASHOVER_EFFECT == 'tree' %} selected{% endif %}>{{ lang('XMASHOVER_TREE') }}</option>
+						<option value="santa"{% if XMASHOVER_EFFECT == 'santa' %} selected{% endif %}>{{ lang('XMASHOVER_SANTA') }}</option>
+						<option value="snowman"{% if XMASHOVER_EFFECT == 'snowman' %} selected{% endif %}>{{ lang('XMASHOVER_SNOWMAN') }}</option>
+						<option value="reindeer"{% if XMASHOVER_EFFECT == 'reindeer' %} selected{% endif %}>{{ lang('XMASHOVER_REINDEER') }}</option>
+					</select>
+				</dd>
+			</dl>
+		{% endif %}
 	</fieldset>
 
 	<fieldset>

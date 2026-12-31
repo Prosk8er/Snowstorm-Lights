@@ -51,4 +51,10 @@ $lang = array_merge($lang, [
 	'SANTAHAT_ENABLED_EXPLAIN'	=> 'Enables or disables the Santa Hat.',
 	'XMASHOVER_ENABLED'		=> 'Enable XMAS Hover',
 	'XMASHOVER_ENABLED_EXPLAIN'	=> 'Enables or disables the XMAS Hover.',
+	'XMASHOVER_EFFECT'		=> 'XMAS Hover Effect',
+	'XMASHOVER_EFFECT_EXPLAIN'	=> 'Select which holiday decoration to display for li row hover.',
+	'XMASHOVER_TREE'		=> 'Tree',
+	'XMASHOVER_SANTA'		=> 'Santa',
+	'XMASHOVER_SNOWMAN'		=> 'Snowman',
+	'XMASHOVER_REINDEER'		=> 'Reindeer',
 ]);

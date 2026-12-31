@@ -16,15 +16,38 @@ class release_1_0_6 extends \phpbb\db\migration\migration
 		return !$this->config->offsetExists('snowstorm_lights_version');
 	}
 
-	static public function depends_on()
+	public static function depends_on()
 	{
 		return ['\prosk8er\snowstormlights\migrations\v10x\release_1_0_5'];
+	}
+
+	public function update_schema()
+	{
+		return [
+			'add_columns'	=> [
+				$this->table_prefix . 'users'	=> [
+					'user_xmashover_effect' => ['VCHAR:32', ''],
+				],
+			],
+		];
 	}
 
 	public function update_data()
 	{
 		return [
+			['config.add', ['xmashover_effect', '']],
 			['config.remove', ['snowstorm_lights_version']],
+		];
+	}
+
+	public function revert_schema()
+	{
+		return [
+			'drop_columns'	=> [
+				$this->table_prefix . 'users'	=> [
+					'user_xmashover_effect',
+				],
+			],
 		];
 	}
 }
