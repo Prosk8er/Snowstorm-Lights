@@ -1,13 +1,14 @@
 #Snowstorm-Lights
 
 Extension for phpBB 3.3.x
-Adds a Snowstorm, Smashable christmas lights, Pure CSS Christmas Lights, CSSnowflakes, Snowbg, and a santa hat to your forum.
+Adds a Snowstorm, Smashable christmas lights, Pure CSS Christmas Lights, CSSnowflakes, Snowbg, santa hat, and a li row hover effect to your forum.
 Snowstorm and smashable christmas lights code written by: http://www.schillmania.com/projects/snowstorm/
 Pure CSS Christmas Lights: https://codepen.io/tobyj/pen/QjvEex
 CSSnowflakes: https://github.com/pajasevi/CSSnowflakes
 
 [![Build Status](https://github.com/Prosk8er/Snowstorm-Lights/workflows/Tests/badge.svg)](https://github.com/Prosk8er/Snowstorm-Lights/actions)
 [![Alt text](https://img.shields.io/badge/phpBB-3.3.x%20Compatible%20-blue.svg)](https://github.com/Prosk8er/Snowstorm-Lights)
+[![Alt text](https://img.shields.io/badge/phpBB-4.0.x%20Compatible%20-blue.svg)](https://github.com/Prosk8er/Snowstorm-Lights)
 
 ## Installation:
     • Copy the entire contents from the unzipped folder to "phpBB/ext/prosk8er/snowstormlights/".
